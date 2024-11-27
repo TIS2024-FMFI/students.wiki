@@ -10,3 +10,4 @@ Výstup od referentky:
 * Pre študentov je väčšinou dôležitejší len obyčajný výpis známok (platí sa za neho menej)
 - Zmena hodnotenia predmetov: najprv slová, potom písmená
 - Niekedy štúdium nebolo rozdelené na stupne, ale bolo len jedno štúdium trvajúce viac rokov
+- Vraj pán Petrík vo svojom systéme nemá zahrnuté úplne detailné info, napr. pri dôvodoch prerušenia, ale aj samotnej dĺžke prerušenia, treba overiť, hlavne pri potvrdeniach do soc.poistovne
