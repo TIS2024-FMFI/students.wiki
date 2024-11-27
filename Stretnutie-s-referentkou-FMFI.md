@@ -1,3 +1,5 @@
+
+![IMG_7507](https://github.com/user-attachments/assets/5d4f302a-be86-4ccd-9fdf-fa7220e8f7ce)
 Dátum: 26.11
 Prítomný: Filip Valíček
 Primárny dôvod návštevy: Zistenie vzoru potvrdenia študenta pre potreby sociálnej poisťovne.
